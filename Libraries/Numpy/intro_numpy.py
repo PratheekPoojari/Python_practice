@@ -1,5 +1,7 @@
 import numpy as np
 
+# Numpy -> Numerical Python
+
 #print(np.__version__)
 
 #my_list = [1,2,3,4] # Regualr Python List.
